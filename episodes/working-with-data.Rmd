@@ -215,7 +215,7 @@ surveys_filtered <- filter(surveys, year >= 1980 & year <= 1985)
 surveys_selected <- select(surveys,
                            year,
                            month,
-                           speciesKey)
+                           gbifID)
 ```
 
 ::::::::::::::::::::::::

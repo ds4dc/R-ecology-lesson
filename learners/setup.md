@@ -135,7 +135,8 @@ the bottom left), then press the <kbd>Enter</kbd> (Windows and Linux) or
 
 ``` r
 install.packages("tidyverse")
-pak::pak("ds4dc/plantdat")
+install.packages("remotes")
+remotes::install_github("ds4dc/plantdat")
 install.packages(c("sf", "rnaturalearth", "rnaturalearthdata", "leaflet"))
 ```
 
