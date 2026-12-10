@@ -400,13 +400,7 @@ surveys_filtered <- filter(surveys, year >= 1980 & year <= 1985)
 surveys_selected <- select(surveys,
                            year,
                            month,
-                           speciesKey)
-```
-
-``` error
-Error in `select()`:
-! Can't select columns that don't exist.
-✖ Column `speciesKey` doesn't exist.
+                           gbifID)
 ```
 
 ::::::::::::::::::::::::

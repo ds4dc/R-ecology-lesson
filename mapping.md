@@ -184,7 +184,7 @@ wrong place on the map, so it is always worth checking what your data uses.
 ## Challenge 1: Missing coordinates
 
 How many records were removed when we created `decaspermum_sf`? Check your
-answer by comparing the number of rows in `decaspermum_thin` and
+answer by comparing the number of rows in `decaspermum_sp` and
 `decaspermum_sf`.
 
 ::: solution
@@ -407,11 +407,16 @@ dir.create("fig_output", showWarnings = FALSE)
 
 ggsave(
   filename = "fig_output/decaspermum_map.png",
-  plot = species_map,
+  plot = species_map + map_limts,
   width = 8,
   height = 6,
   dpi = 300
 )
+```
+
+``` error
+Error:
+! object 'map_limts' not found
 ```
 
 ::: callout
