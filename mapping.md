@@ -407,16 +407,11 @@ dir.create("fig_output", showWarnings = FALSE)
 
 ggsave(
   filename = "fig_output/decaspermum_map.png",
-  plot = species_map + map_limts,
+  plot = species_map + map_limits,
   width = 8,
   height = 6,
   dpi = 300
 )
-```
-
-``` error
-Error:
-! object 'map_limts' not found
 ```
 
 ::: callout
